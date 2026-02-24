@@ -377,7 +377,7 @@ impl Simulator {
                 used_cards_mask |= combo.mask;
                 for j in 0..self.combined_ranges[i].player_count() {
                     let player_idx = self.combined_ranges[i].players()[j];
-                    player_hands[player_idx].cards = combo.hole_cards[player_idx];
+                    player_hands[player_idx].cards = combo.hole_cards[j];
                     player_hands[player_idx].player_idx = player_idx;
                 }
             }
